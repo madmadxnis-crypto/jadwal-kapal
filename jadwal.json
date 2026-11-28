@@ -2,16 +2,6 @@
     {
         "rute": "Makassar",
         "pelayaran": "SPIL",
-        "nama_kapal": "Oriental Diamond - 12/2026",
-        "closing": "27/11/2026 22:00",
-        "etd": "28/11/2026 23:00",
-        "eta": "04/12/2026 10:00",
-        "etb": "04/12/2026 12:00",
-        "open_stack": "13/11/2026 23:00"
-    },
-    {
-        "rute": "Makassar",
-        "pelayaran": "SPIL",
         "nama_kapal": "Oriental Emerald - 17/2026",
         "closing": "29/11/2026 10:00",
         "etd": "30/11/2026 05:00",
@@ -48,16 +38,6 @@
         "eta": "15/12/2026 19:00",
         "etb": "15/12/2026 21:00",
         "open_stack": "29/11/2026 08:00 @ADP (101-105)"
-    },
-    {
-        "rute": "Gorontalo",
-        "pelayaran": "SPIL",
-        "nama_kapal": "Oriental Diamond - 12/2026",
-        "closing": "27/11/2026 22:00",
-        "etd": "28/11/2026 23:00",
-        "eta": "29/11/2026 23:00",
-        "etb": "30/11/2026 02:00",
-        "open_stack": "13/11/2026 23:00"
     },
     {
         "rute": "Gorontalo",
@@ -138,16 +118,6 @@
         "eta": "09/12/2026 09:00",
         "etb": "09/12/2026 11:00",
         "open_stack": "29/11/2026 20:00"
-    },
-    {
-        "rute": "Palu",
-        "pelayaran": "SPIL",
-        "nama_kapal": "Oriental Diamond - 12/2026",
-        "closing": "27/11/2026 22:00",
-        "etd": "28/11/2026 23:00",
-        "eta": "29/11/2026 23:00",
-        "etb": "30/11/2026 02:00",
-        "open_stack": "13/11/2026 23:00"
     },
     {
         "rute": "Palu",
@@ -520,8 +490,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Damaskus Mas - 78/26",
         "closing": "N/A",
-        "etd": "29 Nov 2026",
-        "eta": "01 Dec 2026"
+        "etd": "01 Dec 2026",
+        "eta": "03 Dec 2026"
     },
     {
         "rute": "Pontianak",
