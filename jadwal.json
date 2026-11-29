@@ -3,11 +3,11 @@
         "rute": "Makassar",
         "pelayaran": "SPIL",
         "nama_kapal": "Oriental Emerald - 17/2026",
-        "closing": "29/11/2026 10:00",
-        "etd": "30/11/2026 05:00",
-        "eta": "02/12/2026 16:00",
-        "etb": "02/12/2026 18:00",
-        "open_stack": "22/11/2026 15:00"
+        "closing": "28/11/2026 23:59",
+        "etd": "30/11/2026 08:00",
+        "eta": "02/12/2026 19:00",
+        "etb": "02/12/2026 21:00",
+        "open_stack": "27/11/2026 06:00"
     },
     {
         "rute": "Makassar",
@@ -23,8 +23,8 @@
         "rute": "Bitung",
         "pelayaran": "SPIL",
         "nama_kapal": "Oriental Emerald - 17/2026",
-        "closing": "29/11/2026 10:00",
-        "etd": "30/11/2026 05:00",
+        "closing": "28/11/2026 23:59",
+        "etd": "30/11/2026 08:00",
         "eta": "05/12/2026 23:00",
         "etb": "06/12/2026 01:00",
         "open_stack": "22/11/2026 15:00 @ADP (101-105)"
@@ -72,22 +72,22 @@
     {
         "rute": "Banjarmasin",
         "pelayaran": "SPIL",
-        "nama_kapal": "Armada Serasi - 26/2026",
-        "closing": "25/11/2026 19:00",
-        "etd": "29/11/2026 22:00",
-        "eta": "02/12/2026 12:00",
-        "etb": "02/12/2026 14:00",
-        "open_stack": "25/11/2026 13:00 @DSN (004-005)"
+        "nama_kapal": "Oriental Pacific - 25/2026",
+        "closing": "27/11/2026 23:59",
+        "etd": "30/11/2026 08:00",
+        "eta": "04/12/2026 14:00",
+        "etb": "04/12/2026 16:00",
+        "open_stack": "25/11/2026 22:00 @PERCA 006-007"
     },
     {
         "rute": "Banjarmasin",
         "pelayaran": "SPIL",
-        "nama_kapal": "Oriental Pacific - 25/2026",
-        "closing": "28/11/2026 18:00",
-        "etd": "30/11/2026 06:00",
-        "eta": "04/12/2026 14:00",
-        "etb": "04/12/2026 16:00",
-        "open_stack": "25/11/2026 22:00 @PERCA 006-007"
+        "nama_kapal": "Armada Serasi - 26/2026",
+        "closing": "28/11/2026 23:59",
+        "etd": "30/11/2026 09:00",
+        "eta": "02/12/2026 23:00",
+        "etb": "03/12/2026 01:00",
+        "open_stack": "25/11/2026 13:00 @DSN (004-005)"
     },
     {
         "rute": "Banjarmasin",
@@ -148,16 +148,6 @@
         "eta": "10/12/2026 07:00",
         "etb": "10/12/2026 09:00",
         "open_stack": "29/11/2026 20:00 @ADP (101-105)"
-    },
-    {
-        "rute": "Pontianak",
-        "pelayaran": "SPIL",
-        "nama_kapal": "Spil Renata - 40/2026",
-        "closing": "28/11/2026 16:00",
-        "etd": "30/11/2026 08:00",
-        "eta": "05/12/2026 14:00",
-        "etb": "05/12/2026 16:00",
-        "open_stack": "25/11/2026 13:00 @ADP (101-105)"
     },
     {
         "rute": "Pontianak",
@@ -357,7 +347,7 @@
         "nama_kapal": "Telaga Mas - 56/26",
         "closing": "N/A",
         "etd": "30 Nov 2026",
-        "eta": "04 Dec 2026"
+        "eta": "05 Dec 2026"
     },
     {
         "rute": "Samarinda",
