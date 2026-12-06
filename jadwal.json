@@ -1,15 +1,5 @@
 [
     {
-        "rute": "Makassar",
-        "pelayaran": "SPIL",
-        "nama_kapal": "Hijau Samudra - 19/2026",
-        "closing": "08/12/2026 12:00",
-        "etd": "10/12/2026 06:00",
-        "eta": "12/12/2026 17:00",
-        "etb": "12/12/2026 19:00",
-        "open_stack": "06/12/2026 08:00"
-    },
-    {
         "rute": "Bitung",
         "pelayaran": "SPIL",
         "nama_kapal": "Hijau Samudra - 19/2026",
@@ -290,7 +280,7 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Ifama Mas - 72/26",
         "closing": "N/A",
-        "etd": "12 Dec 2026",
+        "etd": "13 Dec 2026",
         "eta": "18 Dec 2026"
     },
     {
@@ -306,8 +296,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Warih Mas - 79/26",
         "closing": "N/A",
-        "etd": "08 Dec 2026",
-        "eta": "17 Dec 2026"
+        "etd": "10 Dec 2026",
+        "eta": "19 Dec 2026"
     },
     {
         "rute": "Gorontalo",
@@ -387,7 +377,7 @@
         "nama_kapal": "Telaga Mas - 60/26",
         "closing": "N/A",
         "etd": "13 Dec 2026",
-        "eta": "16 Dec 2026"
+        "eta": "17 Dec 2026"
     },
     {
         "rute": "Balikpapan",
@@ -410,8 +400,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Warih Mas - 79/26",
         "closing": "N/A",
-        "etd": "08 Dec 2026",
-        "eta": "10 Dec 2026"
+        "etd": "10 Dec 2026",
+        "eta": "12 Dec 2026"
     },
     {
         "rute": "Banjarmasin",
@@ -522,8 +512,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Damaskus Mas - 84/26",
         "closing": "N/A",
-        "etd": "21 Dec 2026",
-        "eta": "23 Dec 2026"
+        "etd": "22 Dec 2026",
+        "eta": "24 Dec 2026"
     },
     {
         "rute": "Pontianak",
