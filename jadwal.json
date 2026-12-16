@@ -4,99 +4,139 @@
         "pelayaran": "SPIL",
         "nama_kapal": "Oriental Jade - 15/2026",
         "closing": "16/12/2026 22:00",
-        "etd": "18/12/2026 07:00",
-        "eta": "23/12/2026 14:00",
-        "etb": "23/12/2026 16:00",
+        "etd": "17/12/2026 16:00",
+        "eta": "23/12/2026 09:00",
+        "etb": "23/12/2026 11:00",
         "open_stack": "10/11/2026 21:00"
     },
     {
         "rute": "Makassar",
         "pelayaran": "SPIL",
         "nama_kapal": "Oriental Gold - 20/2026",
-        "closing": "16/12/2026 10:00",
-        "etd": "19/12/2026 04:00",
-        "eta": "21/12/2026 15:00",
-        "etb": "21/12/2026 17:00",
+        "closing": "17/12/2026 10:00",
+        "etd": "18/12/2026 23:00",
+        "eta": "21/12/2026 10:00",
+        "etb": "21/12/2026 12:00",
         "open_stack": "09/12/2026 08:00"
+    },
+    {
+        "rute": "Makassar",
+        "pelayaran": "SPIL",
+        "nama_kapal": "Oriental Emerald - 18/2026",
+        "closing": "21/12/2026 22:00",
+        "etd": "23/12/2026 23:00",
+        "eta": "26/12/2026 10:00",
+        "etb": "26/12/2026 12:00",
+        "open_stack": "16/12/2026 10:00 @ADP (101-105)"
     },
     {
         "rute": "Bitung",
         "pelayaran": "SPIL",
         "nama_kapal": "Oriental Gold - 20/2026",
-        "closing": "16/12/2026 10:00",
-        "etd": "19/12/2026 04:00",
-        "eta": "25/12/2026 15:00",
-        "etb": "25/12/2026 17:00",
+        "closing": "17/12/2026 10:00",
+        "etd": "18/12/2026 23:00",
+        "eta": "25/12/2026 02:00",
+        "etb": "25/12/2026 04:00",
         "open_stack": "09/12/2026 08:00 @ADP (101-105)"
+    },
+    {
+        "rute": "Bitung",
+        "pelayaran": "SPIL",
+        "nama_kapal": "Oriental Emerald - 18/2026",
+        "closing": "21/12/2026 22:00",
+        "etd": "23/12/2026 23:00",
+        "eta": "30/12/2026 02:00",
+        "etb": "30/12/2026 04:00",
+        "open_stack": "16/12/2026 10:00 @ADP (101-105)"
     },
     {
         "rute": "Gorontalo",
         "pelayaran": "SPIL",
         "nama_kapal": "Oriental Jade - 15/2026",
         "closing": "16/12/2026 22:00",
-        "etd": "18/12/2026 07:00",
-        "eta": "19/12/2026 14:00",
-        "etb": "19/12/2026 17:00",
+        "etd": "17/12/2026 16:00",
+        "eta": "18/12/2026 23:00",
+        "etb": "19/12/2026 02:00",
         "open_stack": "10/12/2026 21:00 @ADP (101-105)"
     },
     {
-        "rute": "Samarinda",
+        "rute": "Gorontalo",
         "pelayaran": "SPIL",
-        "nama_kapal": "Teluk Berau - 29/2026",
-        "closing": "14/12/2026 22:00",
-        "etd": "17/12/2026 04:00",
-        "eta": "22/12/2026 16:00",
-        "etb": "22/12/2026 18:00",
-        "open_stack": "14/12/2026 14:00"
+        "nama_kapal": "Oriental Diamond - 13/2026",
+        "closing": "23/12/2026 22:00",
+        "etd": "26/12/2026 08:00",
+        "eta": "27/12/2026 14:00",
+        "etb": "27/12/2026 17:00",
+        "open_stack": "16/11/2026 07:00"
     },
     {
         "rute": "Samarinda",
         "pelayaran": "SPIL",
         "nama_kapal": "Selili Baru - 28/2026",
-        "closing": "18/12/2026 10:00",
+        "closing": "17/12/2026 12:00",
         "etd": "20/12/2026 07:00",
         "eta": "25/12/2026 22:00",
         "etb": "26/12/2026 00:00",
         "open_stack": "14/12/2026 15:00"
     },
     {
-        "rute": "Balikpapan",
+        "rute": "Samarinda",
         "pelayaran": "SPIL",
-        "nama_kapal": "Teluk Berau - 29/2026",
-        "closing": "14/12/2026 22:00",
-        "etd": "17/12/2026 04:00",
-        "eta": "21/12/2026 07:00",
-        "etb": "21/12/2026 09:00",
-        "open_stack": "14/12/2026 14:00"
+        "nama_kapal": "Pulau Nunukan - 28/2026",
+        "closing": "22/12/2026 22:00",
+        "etd": "26/12/2026 23:00",
+        "eta": "31/12/2026 21:00",
+        "etb": "31/12/2026 23:00",
+        "open_stack": "17/12/2026 15:00"
     },
     {
         "rute": "Balikpapan",
         "pelayaran": "SPIL",
         "nama_kapal": "Selili Baru - 28/2026",
-        "closing": "18/12/2026 10:00",
+        "closing": "17/12/2026 12:00",
         "etd": "20/12/2026 07:00",
         "eta": "23/12/2026 23:00",
         "etb": "24/12/2026 01:00",
         "open_stack": "14/12/2026 15:00"
     },
     {
+        "rute": "Balikpapan",
+        "pelayaran": "SPIL",
+        "nama_kapal": "Pulau Nunukan - 28/2026",
+        "closing": "22/12/2026 22:00",
+        "etd": "26/12/2026 23:00",
+        "eta": "30/12/2026 15:00",
+        "etb": "30/12/2026 17:00",
+        "open_stack": "17/12/2026 15:00"
+    },
+    {
         "rute": "Banjarmasin",
         "pelayaran": "SPIL",
         "nama_kapal": "Oriental Samudra - 27/2026",
         "closing": "17/12/2026 22:00",
-        "etd": "18/12/2026 21:00",
-        "eta": "21/12/2026 04:00",
-        "etb": "21/12/2026 06:00",
+        "etd": "19/12/2026 03:00",
+        "eta": "21/12/2026 10:00",
+        "etb": "21/12/2026 12:00",
         "open_stack": "12/12/2026 15:00 @CELEBES (107)"
+    },
+    {
+        "rute": "Banjarmasin",
+        "pelayaran": "SPIL",
+        "nama_kapal": "Spil Retno - 37/2026",
+        "closing": "21/12/2026 22:00",
+        "etd": "23/12/2026 23:00",
+        "eta": "26/12/2026 01:00",
+        "etb": "26/12/2026 03:00",
+        "open_stack": "17/12/2026 20:00"
     },
     {
         "rute": "Belawan",
         "pelayaran": "SPIL",
         "nama_kapal": "Armada Permata - 22/2026",
         "closing": "15/12/2026 22:00",
-        "etd": "17/12/2026 20:00",
-        "eta": "20/12/2026 23:00",
-        "etb": "21/12/2026 01:00",
+        "etd": "18/12/2026 03:00",
+        "eta": "21/12/2026 06:00",
+        "etb": "21/12/2026 08:00",
         "open_stack": "08/12/2026 23:00"
     },
     {
@@ -110,14 +150,14 @@
         "open_stack": "11/12/2026 23:00"
     },
     {
-        "rute": "Palu",
+        "rute": "Belawan",
         "pelayaran": "SPIL",
-        "nama_kapal": "Kappa - 28/2026",
-        "closing": "15/12/2026 22:00",
-        "etd": "16/12/2026 11:00",
-        "eta": "18/12/2026 12:00",
-        "etb": "18/12/2026 15:00",
-        "open_stack": "14/12/2026 15:00 @ADP (101-105)"
+        "nama_kapal": "Pekan Timur - 06/2026",
+        "closing": "21/12/2026 22:00",
+        "etd": "25/12/2026 06:00",
+        "eta": "29/12/2026 00:00",
+        "etb": "29/12/2026 02:00",
+        "open_stack": "16/12/2026 14:00"
     },
     {
         "rute": "Palu",
@@ -144,7 +184,7 @@
         "pelayaran": "SPIL",
         "nama_kapal": "Spil Rumi - 43/2026",
         "closing": "16/12/2026 12:00",
-        "etd": "17/12/2026 09:00",
+        "etd": "17/12/2026 08:00",
         "eta": "20/12/2026 19:00",
         "etb": "20/12/2026 21:00",
         "open_stack": "12/12/2026 15:00"
@@ -157,15 +197,15 @@
         "etd": "20/12/2026 13:00",
         "eta": "23/12/2026 22:00",
         "etb": "24/12/2026 00:00",
-        "open_stack": "16/12/2026 10:00"
+        "open_stack": "16/12/2026 10:00 @ADP (101-105)"
     },
     {
         "rute": "Samarinda",
         "pelayaran": "ICON",
         "nama_kapal": "IB V.114/26 - ICON BRAVO",
         "closing": "19/12/2026 04:02",
-        "etd": "Senin, 21 Desember 2026 03:59",
-        "eta": "Jumat, 25 Desember 2026 03:59",
+        "etd": "Rabu, 23 Desember 2026 03:59",
+        "eta": "Minggu, 27 Desember 2026 03:59",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -174,8 +214,8 @@
         "pelayaran": "ICON",
         "nama_kapal": "IB V.113/26 - ICON BRAVO",
         "closing": "19/12/2026 04:00",
-        "etd": "Senin, 21 Desember 2026 03:58",
-        "eta": "Kamis, 24 Desember 2026 03:58",
+        "etd": "Rabu, 23 Desember 2026 03:58",
+        "eta": "Sabtu, 26 Desember 2026 03:58",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -183,9 +223,9 @@
         "rute": "Banjarmasin",
         "pelayaran": "ICON",
         "nama_kapal": "IN I 11 V.11/26 - ICON NEHEMIA I 11",
-        "closing": "15/12/2026 05:00",
-        "etd": "Kamis, 17 Desember 2026 03:49",
-        "eta": "Minggu, 20 Desember 2026 03:50",
+        "closing": "16/12/2026 09:00",
+        "etd": "Rabu, 16 Desember 2026 16:00",
+        "eta": "Sabtu, 19 Desember 2026 16:00",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -196,6 +236,16 @@
         "closing": "16/12/2026 05:00",
         "etd": "Jumat, 18 Desember 2026 09:00",
         "eta": "Minggu, 20 Desember 2026 09:00",
+        "etb": "N/A",
+        "open_stack": "N/A"
+    },
+    {
+        "rute": "Banjarmasin",
+        "pelayaran": "ICON",
+        "nama_kapal": "IN I 11 V.13/26 - ICON NEHEMIA I 11",
+        "closing": "23/12/2026 01:54",
+        "etd": "Jumat, 25 Desember 2026 01:53",
+        "eta": "Senin, 28 Desember 2026 01:53",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -240,6 +290,16 @@
         "open_stack": "N/A"
     },
     {
+        "rute": "Pontianak",
+        "pelayaran": "ICON",
+        "nama_kapal": "IL XIX V.75/26 - ICON LUKAS XIX",
+        "closing": "23/12/2026 01:58",
+        "etd": "Jumat, 25 Desember 2026 01:56",
+        "eta": "Minggu, 27 Desember 2026 01:57",
+        "etb": "N/A",
+        "open_stack": "N/A"
+    },
+    {
         "rute": "Tanjung Pinang",
         "pelayaran": "ICON",
         "nama_kapal": "IJ II 13 V.100/26 - ICON JAMES II 13",
@@ -278,7 +338,7 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Eden Mas - 76/26",
         "closing": "N/A",
-        "etd": "16 Dec 2026",
+        "etd": "17 Dec 2026",
         "eta": "21 Dec 2026"
     },
     {
@@ -294,8 +354,16 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Ifama Mas - 76/26",
         "closing": "N/A",
-        "etd": "28 Dec 2026",
+        "etd": "29 Dec 2026",
         "eta": "03 Jan 2027"
+    },
+    {
+        "rute": "Bitung",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Izumi Mas - 1/27",
+        "closing": "N/A",
+        "etd": "05 Jan 2027",
+        "eta": "11 Jan 2027"
     },
     {
         "rute": "Gorontalo",
@@ -303,7 +371,15 @@
         "nama_kapal": "Tasik Mas - 66/26",
         "closing": "N/A",
         "etd": "22 Dec 2026",
-        "eta": "30 Dec 2026"
+        "eta": "29 Dec 2026"
+    },
+    {
+        "rute": "Gorontalo",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Tasik Mas - 1/27",
+        "closing": "N/A",
+        "etd": "06 Jan 2027",
+        "eta": "14 Jan 2027"
     },
     {
         "rute": "Samarinda",
@@ -390,8 +466,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Eden Mas - 76/26",
         "closing": "N/A",
-        "etd": "16 Dec 2026",
-        "eta": "18 Dec 2026"
+        "etd": "17 Dec 2026",
+        "eta": "19 Dec 2026"
     },
     {
         "rute": "BELAWAN",
