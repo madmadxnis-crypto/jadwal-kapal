@@ -312,6 +312,14 @@
         "eta": "05 Jan 2027"
     },
     {
+        "rute": "Makassar",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Eden Mas - 76/26",
+        "closing": "N/A",
+        "etd": "18 Dec 2026",
+        "eta": "23 Dec 2026"
+    },
+    {
         "rute": "Bitung",
         "pelayaran": "TEMAS",
         "nama_kapal": "Izumi Mas - 70/26",
@@ -324,8 +332,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Ifama Mas - 76/26",
         "closing": "N/A",
-        "etd": "29 Dec 2026",
-        "eta": "03 Jan 2027"
+        "etd": "30 Dec 2026",
+        "eta": "04 Jan 2027"
     },
     {
         "rute": "Bitung",
@@ -340,8 +348,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Ifama Mas - 3/27",
         "closing": "N/A",
-        "etd": "11 Jan 2027",
-        "eta": "16 Jan 2027"
+        "etd": "12 Jan 2027",
+        "eta": "17 Jan 2027"
     },
     {
         "rute": "Gorontalo",
@@ -388,7 +396,7 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Mare Mas - 78/26",
         "closing": "N/A",
-        "etd": "26 Dec 2026",
+        "etd": "27 Dec 2026",
         "eta": "31 Dec 2026"
     },
     {
@@ -420,24 +428,16 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Mare Mas - 78/26",
         "closing": "N/A",
-        "etd": "26 Dec 2026",
+        "etd": "27 Dec 2026",
         "eta": "30 Dec 2026"
     },
     {
         "rute": "Banjarmasin",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Izumi Mas - 70/26",
+        "nama_kapal": "Eden Mas - 76/26",
         "closing": "N/A",
-        "etd": "24 Dec 2026",
-        "eta": "28 Dec 2026"
-    },
-    {
-        "rute": "Banjarmasin",
-        "pelayaran": "TEMAS",
-        "nama_kapal": "Tasik Mas - 66/26",
-        "closing": "N/A",
-        "etd": "22 Dec 2026",
-        "eta": "28 Dec 2026"
+        "etd": "18 Dec 2026",
+        "eta": "20 Dec 2026"
     },
     {
         "rute": "BELAWAN",
@@ -500,7 +500,7 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Mare Mas - 78/26",
         "closing": "N/A",
-        "etd": "26 Dec 2026",
+        "etd": "27 Dec 2026",
         "eta": "02 Jan 2027"
     },
     {
