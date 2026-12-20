@@ -32,16 +32,6 @@
     {
         "rute": "Gorontalo",
         "pelayaran": "SPIL",
-        "nama_kapal": "Teluk Bintuni - 28/2026",
-        "closing": "19/12/2026 22:00",
-        "etd": "20/12/2026 23:00",
-        "eta": "22/12/2026 12:00",
-        "etb": "22/12/2026 15:00",
-        "open_stack": "17/12/2026 10:00 @ADP (101-105)"
-    },
-    {
-        "rute": "Gorontalo",
-        "pelayaran": "SPIL",
         "nama_kapal": "Oriental Diamond - 13/2026",
         "closing": "23/12/2026 23:59",
         "etd": "27/12/2026 16:00",
@@ -102,16 +92,6 @@
     {
         "rute": "Belawan",
         "pelayaran": "SPIL",
-        "nama_kapal": "Pekan Bintang - 18/2026",
-        "closing": "18/12/2026 22:00",
-        "etd": "20/12/2026 22:00",
-        "eta": "29/12/2026 05:00",
-        "etb": "29/12/2026 07:00",
-        "open_stack": "11/12/2026 23:00"
-    },
-    {
-        "rute": "Belawan",
-        "pelayaran": "SPIL",
         "nama_kapal": "Pekan Timur - 06/2026",
         "closing": "22/12/2026 22:00",
         "etd": "24/12/2026 09:00",
@@ -128,16 +108,6 @@
         "eta": "28/12/2026 00:00",
         "etb": "28/12/2026 03:00",
         "open_stack": "18/12/2026 12:00 @ADP (101-105)"
-    },
-    {
-        "rute": "Batam",
-        "pelayaran": "SPIL",
-        "nama_kapal": "Pekan Bintang - 18/2026",
-        "closing": "18/12/2026 22:00",
-        "etd": "20/12/2026 22:00",
-        "eta": "23/12/2026 23:00",
-        "etb": "24/12/2026 01:00",
-        "open_stack": "12/12/2026 23:00 @ADP (101-105)"
     },
     {
         "rute": "Batam",
@@ -252,8 +222,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Gangga Mas - 58/26",
         "closing": "N/A",
-        "etd": "26 Dec 2026",
-        "eta": "29 Dec 2026"
+        "etd": "25 Dec 2026",
+        "eta": "28 Dec 2026"
     },
     {
         "rute": "Makassar",
@@ -500,7 +470,7 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "FLORES MAS - 67/26",
         "closing": "N/A",
-        "etd": "26 Dec 2026",
+        "etd": "25 Dec 2026",
         "eta": "28 Dec 2026"
     },
     {
