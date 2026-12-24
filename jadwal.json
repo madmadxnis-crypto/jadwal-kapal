@@ -2,30 +2,10 @@
     {
         "rute": "Samarinda",
         "pelayaran": "ICON",
-        "nama_kapal": "IB V.114/26 - ICON BRAVO",
-        "closing": "22/12/2026 08:00",
-        "etd": "Rabu, 23 Desember 2026 03:59",
-        "eta": "Minggu, 27 Desember 2026 03:59",
-        "etb": "N/A",
-        "open_stack": "N/A"
-    },
-    {
-        "rute": "Samarinda",
-        "pelayaran": "ICON",
         "nama_kapal": "IB V.118/26 - ICON BRAVO",
         "closing": "01/12/2026 04:49",
         "etd": "Minggu, 03 Januari 2027 03:30",
         "eta": "Kamis, 07 Januari 2027 03:30",
-        "etb": "N/A",
-        "open_stack": "N/A"
-    },
-    {
-        "rute": "Balikpapan",
-        "pelayaran": "ICON",
-        "nama_kapal": "IB V.113/26 - ICON BRAVO",
-        "closing": "22/12/2026 08:00",
-        "etd": "Rabu, 23 Desember 2026 03:58",
-        "eta": "Sabtu, 26 Desember 2026 03:58",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -63,9 +43,9 @@
         "rute": "Batam",
         "pelayaran": "ICON",
         "nama_kapal": "IJ II 13 V.103/26 - ICON JAMES II 13",
-        "closing": "27/12/2026 10:00",
-        "etd": "Sabtu, 26 Desember 2026 08:17",
-        "eta": "Senin, 28 Desember 2026 14:00",
+        "closing": "27/12/2026 03:00",
+        "etd": "Minggu, 27 Desember 2026 08:17",
+        "eta": "Selasa, 29 Desember 2026 14:00",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -73,7 +53,7 @@
         "rute": "Pontianak",
         "pelayaran": "ICON",
         "nama_kapal": "IL XIX V.75/26 - ICON LUKAS XIX",
-        "closing": "23/12/2026 01:58",
+        "closing": "24/12/2026 05:00",
         "etd": "Jumat, 25 Desember 2026 01:56",
         "eta": "Minggu, 27 Desember 2026 01:57",
         "etb": "N/A",
@@ -200,7 +180,7 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Hilir Mas - 2/27",
         "closing": "N/A",
-        "etd": "08 Jan 2027",
+        "etd": "09 Jan 2027",
         "eta": "12 Jan 2027"
     },
     {
@@ -224,7 +204,7 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Hilir Mas - 2/27",
         "closing": "N/A",
-        "etd": "08 Jan 2027",
+        "etd": "09 Jan 2027",
         "eta": "11 Jan 2027"
     },
     {
@@ -242,14 +222,6 @@
         "closing": "N/A",
         "etd": "24 Dec 2026",
         "eta": "30 Dec 2026"
-    },
-    {
-        "rute": "BELAWAN",
-        "pelayaran": "TEMAS",
-        "nama_kapal": "Sungai Mas - 75/26",
-        "closing": "N/A",
-        "etd": "23 Dec 2026",
-        "eta": "27 Dec 2026"
     },
     {
         "rute": "BELAWAN",
@@ -289,15 +261,15 @@
         "nama_kapal": "Hilir Mas - 76/26",
         "closing": "N/A",
         "etd": "30 Dec 2026",
-        "eta": "03 Jan 2027"
+        "eta": "04 Jan 2027"
     },
     {
         "rute": "PALU",
         "pelayaran": "TEMAS",
         "nama_kapal": "Hilir Mas - 2/27",
         "closing": "N/A",
-        "etd": "08 Jan 2027",
-        "eta": "13 Jan 2027"
+        "etd": "09 Jan 2027",
+        "eta": "14 Jan 2027"
     },
     {
         "rute": "PALU",
@@ -306,6 +278,14 @@
         "closing": "N/A",
         "etd": "29 Dec 2026",
         "eta": "04 Jan 2027"
+    },
+    {
+        "rute": "Pontianak",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Umbul Mas - 75/26",
+        "closing": "N/A",
+        "etd": "24 Dec 2026",
+        "eta": "26 Dec 2026"
     },
     {
         "rute": "Pontianak",
@@ -336,8 +316,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "FLORES MAS - 67/26",
         "closing": "N/A",
-        "etd": "26 Dec 2026",
-        "eta": "28 Dec 2026"
+        "etd": "28 Dec 2026",
+        "eta": "30 Dec 2026"
     },
     {
         "rute": "BATAM",
