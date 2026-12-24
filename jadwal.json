@@ -84,7 +84,7 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Gangga Mas - 58/26",
         "closing": "N/A",
-        "etd": "30 Dec 2026",
+        "etd": "31 Dec 2026",
         "eta": "03 Jan 2027"
     },
     {
@@ -116,7 +116,7 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Telaga Mas - 1/27",
         "closing": "N/A",
-        "etd": "04 Jan 2027",
+        "etd": "05 Jan 2027",
         "eta": "08 Jan 2027"
     },
     {
@@ -173,7 +173,7 @@
         "nama_kapal": "Hilir Mas - 76/26",
         "closing": "N/A",
         "etd": "30 Dec 2026",
-        "eta": "02 Jan 2027"
+        "eta": "03 Jan 2027"
     },
     {
         "rute": "Samarinda",
@@ -181,7 +181,7 @@
         "nama_kapal": "Hilir Mas - 2/27",
         "closing": "N/A",
         "etd": "09 Jan 2027",
-        "eta": "12 Jan 2027"
+        "eta": "13 Jan 2027"
     },
     {
         "rute": "Samarinda",
@@ -197,7 +197,7 @@
         "nama_kapal": "Hilir Mas - 76/26",
         "closing": "N/A",
         "etd": "30 Dec 2026",
-        "eta": "01 Jan 2027"
+        "eta": "02 Jan 2027"
     },
     {
         "rute": "Balikpapan",
@@ -205,7 +205,7 @@
         "nama_kapal": "Hilir Mas - 2/27",
         "closing": "N/A",
         "etd": "09 Jan 2027",
-        "eta": "11 Jan 2027"
+        "eta": "12 Jan 2027"
     },
     {
         "rute": "Balikpapan",
@@ -226,10 +226,18 @@
     {
         "rute": "BELAWAN",
         "pelayaran": "TEMAS",
+        "nama_kapal": "Sungai Mas - 75/26",
+        "closing": "N/A",
+        "etd": "24 Dec 2026",
+        "eta": "28 Dec 2026"
+    },
+    {
+        "rute": "BELAWAN",
+        "pelayaran": "TEMAS",
         "nama_kapal": "Sungai Mas - 1/27",
         "closing": "N/A",
-        "etd": "01 Jan 2027",
-        "eta": "04 Jan 2027"
+        "etd": "02 Jan 2027",
+        "eta": "05 Jan 2027"
     },
     {
         "rute": "BELAWAN",
