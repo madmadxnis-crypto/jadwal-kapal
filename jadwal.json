@@ -74,8 +74,8 @@
         "pelayaran": "ICON",
         "nama_kapal": "IL XIX V.75/26 - ICON LUKAS XIX",
         "closing": "24/12/2026 05:00",
-        "etd": "Jumat, 25 Desember 2026 01:56",
-        "eta": "Minggu, 27 Desember 2026 01:57",
+        "etd": "Jumat, 25 Desember 2026 18:12",
+        "eta": "Minggu, 27 Desember 2026 14:00",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -162,8 +162,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Ifama Mas - 76/26",
         "closing": "N/A",
-        "etd": "30 Dec 2026",
-        "eta": "04 Jan 2027"
+        "etd": "02 Jan 2027",
+        "eta": "07 Jan 2027"
     },
     {
         "rute": "Bitung",
@@ -178,8 +178,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Ifama Mas - 3/27",
         "closing": "N/A",
-        "etd": "13 Jan 2027",
-        "eta": "18 Jan 2027"
+        "etd": "16 Jan 2027",
+        "eta": "21 Jan 2027"
     },
     {
         "rute": "Gorontalo",
@@ -347,14 +347,14 @@
         "nama_kapal": "Gale Mas - 63/26",
         "closing": "N/A",
         "etd": "03 Jan 2027",
-        "eta": "05 Jan 2027"
+        "eta": "06 Jan 2027"
     },
     {
         "rute": "BATAM",
         "pelayaran": "TEMAS",
         "nama_kapal": "Gale Mas - 3/27",
         "closing": "N/A",
-        "etd": "11 Jan 2027",
+        "etd": "12 Jan 2027",
         "eta": "14 Jan 2027"
     }
 ]
