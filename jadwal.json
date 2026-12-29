@@ -142,32 +142,24 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Ifama Mas - 6/27",
         "closing": "N/A",
-        "etd": "17 Jan 2027",
-        "eta": "22 Jan 2027"
+        "etd": "18 Jan 2027",
+        "eta": "23 Jan 2027"
     },
     {
         "rute": "Bitung",
         "pelayaran": "TEMAS",
         "nama_kapal": "Ifama Mas - 1/27",
         "closing": "N/A",
-        "etd": "02 Jan 2027",
+        "etd": "03 Jan 2027",
         "eta": "09 Jan 2027"
-    },
-    {
-        "rute": "Gorontalo",
-        "pelayaran": "TEMAS",
-        "nama_kapal": "Damaskus Mas - 84/26",
-        "closing": "N/A",
-        "etd": "30 Dec 2026",
-        "eta": "07 Jan 2027"
     },
     {
         "rute": "Gorontalo",
         "pelayaran": "TEMAS",
         "nama_kapal": "Damaskus Mas - 2/27",
         "closing": "N/A",
-        "etd": "15 Jan 2027",
-        "eta": "23 Jan 2027"
+        "etd": "13 Jan 2027",
+        "eta": "21 Jan 2027"
     },
     {
         "rute": "Samarinda",
