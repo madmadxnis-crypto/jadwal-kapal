@@ -94,8 +94,8 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Gangga Mas - 58/26",
         "closing": "N/A",
-        "etd": "31 Dec 2026",
-        "eta": "03 Jan 2027"
+        "etd": "29 Dec 2026",
+        "eta": "01 Jan 2027"
     },
     {
         "rute": "Makassar",
@@ -108,26 +108,26 @@
     {
         "rute": "Makassar",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Gaung Mas - 1/27",
+        "nama_kapal": "Gangga Mas - 2/27",
         "closing": "N/A",
-        "etd": "04 Jan 2027",
-        "eta": "07 Jan 2027"
+        "etd": "06 Jan 2027",
+        "eta": "10 Jan 2027"
     },
     {
         "rute": "Makassar",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Gangga Mas - 2/27",
+        "nama_kapal": "Gaung Mas - 1/27",
         "closing": "N/A",
-        "etd": "08 Jan 2027",
-        "eta": "11 Jan 2027"
+        "etd": "07 Jan 2027",
+        "eta": "10 Jan 2027"
     },
     {
         "rute": "Makassar",
         "pelayaran": "TEMAS",
         "nama_kapal": "Gaung Mas - 4/27",
         "closing": "N/A",
-        "etd": "16 Jan 2027",
-        "eta": "19 Jan 2027"
+        "etd": "19 Jan 2027",
+        "eta": "22 Jan 2027"
     },
     {
         "rute": "Bitung",
@@ -226,6 +226,14 @@
         "eta": "06 Jan 2027"
     },
     {
+        "rute": "BELAWAN",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Sungai Mas - 4/27",
+        "closing": "N/A",
+        "etd": "11 Jan 2027",
+        "eta": "14 Jan 2027"
+    },
+    {
         "rute": "PALU",
         "pelayaran": "TEMAS",
         "nama_kapal": "Hilir Mas - 76/26",
@@ -246,7 +254,7 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Eagle Mas - 84/26",
         "closing": "N/A",
-        "etd": "31 Dec 2026",
+        "etd": "30 Dec 2026",
         "eta": "02 Jan 2027"
     },
     {
