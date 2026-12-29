@@ -22,16 +22,6 @@
     {
         "rute": "Banjarmasin",
         "pelayaran": "ICON",
-        "nama_kapal": "IN I 11 V.13/26 - ICON NEHEMIA I 11",
-        "closing": "28/12/2026 05:00",
-        "etd": "Minggu, 27 Desember 2026 17:30",
-        "eta": "Rabu, 30 Desember 2026 01:00",
-        "etb": "N/A",
-        "open_stack": "N/A"
-    },
-    {
-        "rute": "Banjarmasin",
-        "pelayaran": "ICON",
         "nama_kapal": "IG V V.46/27 - MV. ICON GALATIA V",
         "closing": "03/01/2027 04:35",
         "etd": "Selasa, 05 Januari 2027 04:34",
@@ -63,9 +53,9 @@
         "rute": "Pontianak",
         "pelayaran": "ICON",
         "nama_kapal": "IM VI 8 V.57/26 - ICON MIKHA VI 8",
-        "closing": "28/12/2026 16:00",
-        "etd": "Selasa, 29 Desember 2026 05:00",
-        "eta": "Rabu, 30 Desember 2026 05:01",
+        "closing": "29/12/2026 06:00",
+        "etd": "Selasa, 29 Desember 2026 06:36",
+        "eta": "Kamis, 31 Desember 2026 01:00",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -76,6 +66,16 @@
         "closing": "29/12/2026 03:25",
         "etd": "Rabu, 30 Desember 2026 03:24",
         "eta": "Jumat, 01 Januari 2027 03:24",
+        "etb": "N/A",
+        "open_stack": "N/A"
+    },
+    {
+        "rute": "Pontianak",
+        "pelayaran": "ICON",
+        "nama_kapal": "IL XIX V.1/27 - ICON LUKAS XIX",
+        "closing": "05/01/2027 03:35",
+        "etd": "Rabu, 06 Januari 2027 03:32",
+        "eta": "Jumat, 08 Januari 2027 03:32",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -93,6 +93,14 @@
         "rute": "Makassar",
         "pelayaran": "TEMAS",
         "nama_kapal": "Gangga Mas - 58/26",
+        "closing": "N/A",
+        "etd": "31 Dec 2026",
+        "eta": "03 Jan 2027"
+    },
+    {
+        "rute": "Makassar",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Telaga Mas - 63/26",
         "closing": "N/A",
         "etd": "31 Dec 2026",
         "eta": "03 Jan 2027"
@@ -122,19 +130,19 @@
         "eta": "19 Jan 2027"
     },
     {
-        "rute": "Makassar",
+        "rute": "Bitung",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Telaga Mas - 63/26",
+        "nama_kapal": "Ifama Mas - 1/27",
         "closing": "N/A",
-        "etd": "31 Dec 2026",
-        "eta": "03 Jan 2027"
+        "etd": "03 Jan 2027",
+        "eta": "09 Jan 2027"
     },
     {
         "rute": "Bitung",
         "pelayaran": "TEMAS",
         "nama_kapal": "Izumi Mas - 3/27",
         "closing": "N/A",
-        "etd": "08 Jan 2027",
+        "etd": "09 Jan 2027",
         "eta": "14 Jan 2027"
     },
     {
@@ -144,14 +152,6 @@
         "closing": "N/A",
         "etd": "18 Jan 2027",
         "eta": "23 Jan 2027"
-    },
-    {
-        "rute": "Bitung",
-        "pelayaran": "TEMAS",
-        "nama_kapal": "Ifama Mas - 1/27",
-        "closing": "N/A",
-        "etd": "03 Jan 2027",
-        "eta": "09 Jan 2027"
     },
     {
         "rute": "Gorontalo",
@@ -204,14 +204,6 @@
     {
         "rute": "BELAWAN",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Sungai Mas - 1/27",
-        "closing": "N/A",
-        "etd": "03 Jan 2027",
-        "eta": "06 Jan 2027"
-    },
-    {
-        "rute": "BELAWAN",
-        "pelayaran": "TEMAS",
         "nama_kapal": "Huanghe Mas - 67/26",
         "closing": "N/A",
         "etd": "30 Dec 2026",
@@ -220,10 +212,18 @@
     {
         "rute": "BELAWAN",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Belik Mas - 79/26",
+        "nama_kapal": "Belik Mas - 1/27",
         "closing": "N/A",
-        "etd": "30 Dec 2026",
-        "eta": "03 Jan 2027"
+        "etd": "31 Dec 2026",
+        "eta": "04 Jan 2027"
+    },
+    {
+        "rute": "BELAWAN",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Sungai Mas - 1/27",
+        "closing": "N/A",
+        "etd": "03 Jan 2027",
+        "eta": "06 Jan 2027"
     },
     {
         "rute": "PALU",
@@ -260,9 +260,25 @@
     {
         "rute": "BATAM",
         "pelayaran": "TEMAS",
+        "nama_kapal": "Jales Mas - 75/26",
+        "closing": "N/A",
+        "etd": "29 Dec 2026",
+        "eta": "29 Dec 2026"
+    },
+    {
+        "rute": "BATAM",
+        "pelayaran": "TEMAS",
         "nama_kapal": "FLORES MAS - 67/26",
         "closing": "N/A",
         "etd": "29 Dec 2026",
         "eta": "31 Dec 2026"
+    },
+    {
+        "rute": "BATAM",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "FLORES MAS - 3/27",
+        "closing": "N/A",
+        "etd": "06 Jan 2027",
+        "eta": "09 Jan 2027"
     }
 ]
