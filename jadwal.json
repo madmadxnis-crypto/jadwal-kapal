@@ -23,9 +23,9 @@
         "rute": "Banjarmasin",
         "pelayaran": "ICON",
         "nama_kapal": "IG V V.46/27 - MV. ICON GALATIA V",
-        "closing": "03/01/2027 04:35",
-        "etd": "Selasa, 05 Januari 2027 04:34",
-        "eta": "Kamis, 07 Januari 2027 04:34",
+        "closing": "05/01/2027 16:00",
+        "etd": "Kamis, 07 Januari 2027 04:34",
+        "eta": "Sabtu, 09 Januari 2027 04:34",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -33,8 +33,8 @@
         "rute": "Banjarmasin",
         "pelayaran": "ICON",
         "nama_kapal": "IN I 11 V.02/27 - ICON NEHEMIA I 11",
-        "closing": "05/01/2027 07:49",
-        "etd": "Kamis, 07 Januari 2027 07:48",
+        "closing": "06/01/2027 16:00",
+        "etd": "Jumat, 08 Januari 2027 07:48",
         "eta": "Minggu, 10 Januari 2027 07:48",
         "etb": "N/A",
         "open_stack": "N/A"
@@ -43,9 +43,9 @@
         "rute": "Batam",
         "pelayaran": "ICON",
         "nama_kapal": "IJ II 13 V.01/27 - ICON JAMES II 13",
-        "closing": "01/01/2027 04:03",
-        "etd": "Minggu, 03 Januari 2027 04:00",
-        "eta": "Selasa, 05 Januari 2027 04:00",
+        "closing": "07/01/2027 13:03",
+        "etd": "Jumat, 08 Januari 2027 04:00",
+        "eta": "Minggu, 10 Januari 2027 04:00",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -63,7 +63,7 @@
         "rute": "Pontianak",
         "pelayaran": "ICON",
         "nama_kapal": "IL XIX V.1/27 - ICON LUKAS XIX",
-        "closing": "05/01/2027 03:35",
+        "closing": "05/01/2027 16:00",
         "etd": "Rabu, 06 Januari 2027 03:32",
         "eta": "Jumat, 08 Januari 2027 03:32",
         "etb": "N/A",
@@ -73,9 +73,9 @@
         "rute": "Tanjung Pinang",
         "pelayaran": "ICON",
         "nama_kapal": "IJ II 13 V.02/27 - ICON JAMES II 13",
-        "closing": "01/01/2027 04:04",
-        "etd": "Minggu, 03 Januari 2027 04:01",
-        "eta": "Rabu, 06 Januari 2027 04:01",
+        "closing": "07/01/2027 13:04",
+        "etd": "Jumat, 08 Januari 2027 04:01",
+        "eta": "Senin, 11 Januari 2027 04:01",
         "etb": "N/A",
         "open_stack": "N/A"
     },
@@ -98,7 +98,7 @@
     {
         "rute": "Makassar",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Gaung Mas - 1/27",
+        "nama_kapal": "Gaung Mas - 2/27",
         "closing": "N/A",
         "etd": "07 Jan 2027",
         "eta": "10 Jan 2027"
@@ -106,7 +106,7 @@
     {
         "rute": "Makassar",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Gaung Mas - 4/27",
+        "nama_kapal": "Gaung Mas - 5/27",
         "closing": "N/A",
         "etd": "19 Jan 2027",
         "eta": "22 Jan 2027"
@@ -138,10 +138,50 @@
     {
         "rute": "Gorontalo",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Damaskus Mas - 2/27",
+        "nama_kapal": "Telaga Mas - 63/26",
         "closing": "N/A",
-        "etd": "13 Jan 2027",
-        "eta": "21 Jan 2027"
+        "etd": "31 Dec 2026",
+        "eta": "15 Jan 2027"
+    },
+    {
+        "rute": "Gorontalo",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Ifama Mas - 1/27",
+        "closing": "N/A",
+        "etd": "03 Jan 2027",
+        "eta": "13 Jan 2027"
+    },
+    {
+        "rute": "Gorontalo",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Gangga Mas - 2/27",
+        "closing": "N/A",
+        "etd": "06 Jan 2027",
+        "eta": "25 Jan 2027"
+    },
+    {
+        "rute": "Gorontalo",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Gaung Mas - 2/27",
+        "closing": "N/A",
+        "etd": "07 Jan 2027",
+        "eta": "25 Jan 2027"
+    },
+    {
+        "rute": "Gorontalo",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Izumi Mas - 3/27",
+        "closing": "N/A",
+        "etd": "09 Jan 2027",
+        "eta": "13 Jan 2027"
+    },
+    {
+        "rute": "Gorontalo",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Ifama Mas - 6/27",
+        "closing": "N/A",
+        "etd": "18 Jan 2027",
+        "eta": "25 Jan 2027"
     },
     {
         "rute": "Samarinda",
@@ -188,16 +228,16 @@
         "pelayaran": "TEMAS",
         "nama_kapal": "Huanghe Mas - 67/26",
         "closing": "N/A",
-        "etd": "30 Dec 2026",
+        "etd": "31 Dec 2026",
         "eta": "03 Jan 2027"
     },
     {
         "rute": "BELAWAN",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Belik Mas - 1/27",
+        "nama_kapal": "Belik Mas - 79/26",
         "closing": "N/A",
-        "etd": "01 Jan 2027",
-        "eta": "05 Jan 2027"
+        "etd": "31 Dec 2026",
+        "eta": "04 Jan 2027"
     },
     {
         "rute": "BELAWAN",
@@ -234,14 +274,6 @@
     {
         "rute": "Pontianak",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Eagle Mas - 84/26",
-        "closing": "N/A",
-        "etd": "30 Dec 2026",
-        "eta": "01 Jan 2027"
-    },
-    {
-        "rute": "Pontianak",
-        "pelayaran": "TEMAS",
         "nama_kapal": "Eagle Mas - 86/26",
         "closing": "N/A",
         "etd": "06 Jan 2027",
@@ -250,9 +282,25 @@
     {
         "rute": "BATAM",
         "pelayaran": "TEMAS",
-        "nama_kapal": "FLORES MAS - 3/27",
+        "nama_kapal": "FLORES MAS - 1/27",
+        "closing": "N/A",
+        "etd": "01 Jan 2027",
+        "eta": "03 Jan 2027"
+    },
+    {
+        "rute": "BATAM",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "Gale Mas - 2/27",
         "closing": "N/A",
         "etd": "06 Jan 2027",
-        "eta": "09 Jan 2027"
+        "eta": "08 Jan 2027"
+    },
+    {
+        "rute": "BATAM",
+        "pelayaran": "TEMAS",
+        "nama_kapal": "FLORES MAS - 4/27",
+        "closing": "N/A",
+        "etd": "09 Jan 2027",
+        "eta": "12 Jan 2027"
     }
 ]
