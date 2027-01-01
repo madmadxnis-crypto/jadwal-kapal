@@ -176,42 +176,10 @@
     {
         "rute": "Samarinda",
         "pelayaran": "TEMAS",
-        "nama_kapal": "Hilir Mas - 76/26",
-        "closing": "N/A",
-        "etd": "01 Jan 2027",
-        "eta": "04 Jan 2027"
-    },
-    {
-        "rute": "Samarinda",
-        "pelayaran": "TEMAS",
-        "nama_kapal": "Hilir Mas - 2/27",
-        "closing": "N/A",
-        "etd": "11 Jan 2027",
-        "eta": "14 Jan 2027"
-    },
-    {
-        "rute": "Samarinda",
-        "pelayaran": "TEMAS",
         "nama_kapal": "Mare Mas - 4/27",
         "closing": "N/A",
         "etd": "12 Jan 2027",
         "eta": "17 Jan 2027"
-    },
-    {
-        "rute": "Balikpapan",
-        "pelayaran": "TEMAS",
-        "nama_kapal": "Hilir Mas - 76/26",
-        "closing": "N/A",
-        "etd": "01 Jan 2027",
-        "eta": "03 Jan 2027"
-    },
-    {
-        "rute": "Balikpapan",
-        "pelayaran": "TEMAS",
-        "nama_kapal": "Hilir Mas - 2/27",
-        "closing": "N/A",
-        "etd": "11 Jan 2027",
-        "eta": "13 Jan 2027"
     },
     {
         "rute": "Balikpapan",
@@ -244,22 +212,6 @@
         "closing": "N/A",
         "etd": "13 Jan 2027",
         "eta": "16 Jan 2027"
-    },
-    {
-        "rute": "PALU",
-        "pelayaran": "TEMAS",
-        "nama_kapal": "Hilir Mas - 76/26",
-        "closing": "N/A",
-        "etd": "01 Jan 2027",
-        "eta": "06 Jan 2027"
-    },
-    {
-        "rute": "PALU",
-        "pelayaran": "TEMAS",
-        "nama_kapal": "Hilir Mas - 2/27",
-        "closing": "N/A",
-        "etd": "11 Jan 2027",
-        "eta": "15 Jan 2027"
     },
     {
         "rute": "PALU",
